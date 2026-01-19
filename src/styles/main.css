@@ -1,0 +1,10 @@
+
+@import './base/reset.css';
+@import './base/variables.css';
+@import './base/typography.css';
+@import './layout/header.css';
+@import './layout/notes.css';
+@import './layout/footer.css';
+
+.container{padding:1rem;}
+.add-note textarea{width:100%;height:80px;}

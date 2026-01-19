@@ -1,0 +1,1 @@
+export const isValid = (t,c)=>t.trim()&&c.trim();

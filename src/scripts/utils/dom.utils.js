@@ -1,0 +1,1 @@
+export const qs = (id) => document.getElementById(id);
